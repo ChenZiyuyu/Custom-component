@@ -1,0 +1,3 @@
+<resources>
+    <dimen name="custom_tab_padding">40dp</dimen>
+</resources>
